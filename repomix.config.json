@@ -1,0 +1,42 @@
+{
+  "output": {
+    "filePath": "drivelanding-front.xml",
+    "style": "xml",
+    "headerText": "Repomix Repository Pack for Next.js (TS + Tailwind + Shadcn)",
+    "topFilesLength": 10,
+    "showLineNumbers": false,
+    "removeComments": false,
+    "removeEmptyLines": false
+  },
+  "include": [
+    "**/*"
+  ],
+  "exclude": [
+    ".next/**",
+    "node_modules/**",
+    ".git/**",
+    "package-lock.json",
+    "yarn.lock",
+    "pnpm-lock.yaml",
+    "bun.lockb",
+    "public/**",
+    "dist/**",
+    "build/**",
+    ".vercel/**",
+    "*.log",
+    "**/*.png",
+    "**/*.jpg",
+    "**/*.jpeg",
+    "**/*.gif",
+    "**/*.svg",
+    "**/*.ico",
+    "**/*.woff",
+    "**/*.woff2",
+    "**/*.eot",
+    "**/*.ttf",
+    "components/ui/**"
+  ],
+  "security": {
+    "enableSecurityCheck": true
+  }
+}
